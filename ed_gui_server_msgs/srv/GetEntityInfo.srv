@@ -1,9 +1,19 @@
+# measurement_image_border that gives the whole camera image as measurement_image_unmasked
+int32 WHOLE_IMAGE=-1
+
 string id
+# Pixels of the camera image around the entity in measurement_image_unmasked; WHOLE_IMAGE for the whole image
 int32 measurement_image_border
 ---
 string type
 string[] property_names
 string[] property_values
+# The camera image of the entity's last measurement, black outside the entity's mask (JPEG; empty without one)
 uint8[] measurement_image
+# The part of that camera image around the entity's mask, with measurement_image_border pixels on every side (JPEG)
 uint8[] measurement_image_unmasked
+# Where the entity's mask is in measurement_image_unmasked
+sensor_msgs/RegionOfInterest measurement_image_roi
+# When the measurement was taken; zero without one
+time measurement_stamp
 string[] affordances

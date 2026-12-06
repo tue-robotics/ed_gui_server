@@ -31,6 +31,7 @@ include_directories(
 
 add_library(${PROJECT_NAME}_plugin
   src/gui_server_plugin.cpp
+  src/measurement_images.cpp
   src/robot.cpp
 )
 target_link_libraries(${PROJECT_NAME}_plugin ${Boost_LIBRARIES} ${catkin_LIBRARIES})
@@ -62,4 +63,7 @@ install(
 if(CATKIN_ENABLE_TESTING)
   find_package(catkin_lint_cmake REQUIRED)
   catkin_add_catkin_lint_test("-W2")
+
+  catkin_add_gtest(test_measurement_images test/test_measurement_images.cpp)
+  target_link_libraries(test_measurement_images ${PROJECT_NAME}_plugin ${catkin_LIBRARIES})
 endif()
