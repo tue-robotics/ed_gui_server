@@ -1,8 +1,8 @@
-#ifndef ED_GUI_SERVER_PLUGIN_H_
-#define ED_GUI_SERVER_PLUGIN_H_
+#ifndef ED_GUI_SERVER_PLUGIN_HPP_
+#define ED_GUI_SERVER_PLUGIN_HPP_
 
-#include <ed/plugin.h>
-#include <ed/types.h>
+#include <ed/plugin.hpp>
+#include <ed/types.hpp>
 
 #include <ed_gui_server_interfaces/msg/entity_infos.hpp>
 #include <ed_gui_server_interfaces/srv/get_entity_info.hpp>
@@ -11,14 +11,14 @@
 #include <ed_gui_server_interfaces/srv/query_entities.hpp>
 #include <ed_gui_server_interfaces/srv/query_meshes.hpp>
 
-#include <geolib/Shape.h>
+#include <geolib/Shape.hpp>
 
 #include <rclcpp/callback_group.hpp>
 #include <rclcpp/executors/single_threaded_executor.hpp>
 #include <rclcpp/publisher.hpp>
 #include <rclcpp/service.hpp>
 
-#include "robot.h"
+#include "robot.hpp"
 
 #include <memory>
 #include <string>

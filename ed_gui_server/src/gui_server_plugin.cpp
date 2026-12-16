@@ -1,19 +1,19 @@
-#include "gui_server_plugin.h"
+#include "gui_server_plugin.hpp"
 
-#include "robot.h"
+#include "robot.hpp"
 
-#include <ed/convex_hull.h>
-#include <ed/entity.h>
-#include <ed/error_context.h>
-#include <ed/init_data.h>
-#include <ed/io/filesystem/write.h>
-#include <ed/mask.h>
-#include <ed/measurement.h>
-#include <ed/models/shape_loader.h>
-#include <ed/plugin.h>
-#include <ed/rendering.h>
-#include <ed/types.h>
-#include <ed/world_model.h>
+#include <ed/convex_hull.hpp>
+#include <ed/entity.hpp>
+#include <ed/error_context.hpp>
+#include <ed/init_data.hpp>
+#include <ed/io/filesystem/write.hpp>
+#include <ed/mask.hpp>
+#include <ed/measurement.hpp>
+#include <ed/models/shape_loader.hpp>
+#include <ed/plugin.hpp>
+#include <ed/rendering.hpp>
+#include <ed/types.hpp>
+#include <ed/world_model.hpp>
 
 #include <ed_gui_server_interfaces/msg/entity_info.hpp>
 #include <ed_gui_server_interfaces/msg/entity_infos.hpp>
@@ -26,24 +26,24 @@
 #include <ed_gui_server_interfaces/srv/query_entities.hpp>
 #include <ed_gui_server_interfaces/srv/query_meshes.hpp>
 
-#include <geolib/CompositeShape.h>
-#include <geolib/datatypes.h>
-#include <geolib/math_types.h>
-#include <geolib/Mesh.h>
-#include <geolib/ros/msg_conversions.h>
-#include <geolib/sensors/DepthCamera.h>
-#include <geolib/Shape.h>
+#include <geolib/CompositeShape.hpp>
+#include <geolib/datatypes.hpp>
+#include <geolib/math_types.hpp>
+#include <geolib/Mesh.hpp>
+#include <geolib/ros/msg_conversions.hpp>
+#include <geolib/sensors/DepthCamera.hpp>
+#include <geolib/Shape.hpp>
 
 // IWYU pragma: begin_keep
-#include <rgbd/image.h>
-#include <rgbd/types.h>
+#include <rgbd/image.hpp>
+#include <rgbd/types.hpp>
 // IWYU pragma: end_keep
-#include <rgbd/ros/conversions.h>
+#include <rgbd/ros/conversions.hpp>
 
-#include <tue/config/configuration.h>
-#include <tue/config/loaders/yaml.h>
-#include <tue/config/reader.h>
-#include <tue/config/types.h>
+#include <tue/config/configuration.hpp>
+#include <tue/config/loaders/yaml.hpp>
+#include <tue/config/reader.hpp>
+#include <tue/config/types.hpp>
 
 #include <rclcpp/callback_group.hpp>
 #include <rclcpp/logger.hpp>

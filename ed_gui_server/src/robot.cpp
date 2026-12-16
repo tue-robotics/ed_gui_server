@@ -1,20 +1,20 @@
-#include "robot.h"
+#include "robot.hpp"
 
 #include <ament_index_cpp/get_package_share_path.hpp>
 
-#include <ed/error_context.h>
-#include <ed/models/shape_loader.h>
-#include <ed/types.h>
+#include <ed/error_context.hpp>
+#include <ed/models/shape_loader.hpp>
+#include <ed/types.hpp>
 
 #include <ed_gui_server_interfaces/msg/entity_info.hpp>
 
-#include <geolib/Box.h>
-#include <geolib/CompositeShape.h>
-#include <geolib/datatypes.h>
-#include <geolib/io/import.h>
-#include <geolib/math_types.h>
-#include <geolib/ros/msg_conversions.h>
-#include <geolib/Shape.h>
+#include <geolib/Box.hpp>
+#include <geolib/CompositeShape.hpp>
+#include <geolib/datatypes.hpp>
+#include <geolib/io/import.hpp>
+#include <geolib/math_types.hpp>
+#include <geolib/ros/msg_conversions.hpp>
+#include <geolib/Shape.hpp>
 
 #include <geometry_msgs/msg/transform_stamped.hpp>
 
