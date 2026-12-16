@@ -1,12 +1,12 @@
-#ifndef ED_GUI_SERVER_ROBOT_H_
-#define ED_GUI_SERVER_ROBOT_H_
+#ifndef ED_GUI_SERVER_ROBOT_HPP_
+#define ED_GUI_SERVER_ROBOT_HPP_
 
-#include <ed/types.h>
+#include <ed/types.hpp>
 
 #include <ed_gui_server_interfaces/msg/color.hpp>
 #include <ed_gui_server_interfaces/msg/entity_info.hpp>
 
-#include <geolib/datatypes.h>
+#include <geolib/datatypes.hpp>
 
 #include <rclcpp/node.hpp>
 

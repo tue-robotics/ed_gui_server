@@ -38,9 +38,9 @@ find_package(OpenCV REQUIRED)
 
 add_library(${PROJECT_NAME}_plugin SHARED
   src/gui_server_plugin.cpp
-  src/gui_server_plugin.h
+  src/gui_server_plugin.hpp
   src/robot.cpp
-  src/robot.h
+  src/robot.hpp
 )
 target_link_libraries(${PROJECT_NAME}_plugin PUBLIC
   ed::ed_core
